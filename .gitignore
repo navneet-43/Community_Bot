@@ -1,7 +1,4 @@
 # Environment variables
-.env
-.env.local
-.env.production
 
 # Python
 __pycache__/
@@ -46,10 +43,11 @@ bot_final.log
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
 
 # Bot specific
 bot.pid
+config.bat
+node_modules
